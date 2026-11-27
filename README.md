@@ -1,4 +1,7 @@
 # Sliding Authentication Panel Component
+> **Live Demo:** View Sliding Auth Panel: (https://sliding-authentication-panel-compon-theta.vercel.app)
+>
+> Built as a clean split authentication UI showcase with sliding panel transitions, social sign-in options, and email registration fields. Feel free to explore the live preview, inspect the code, or adapt any part of it for your own UI experiments.
 
 A production-ready, interactive, and modern sliding authentication component built with **Next.js 15 (App Router)**, **React 19**, and **Tailwind CSS v4**. 
 
